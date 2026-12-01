@@ -13,6 +13,11 @@
 
 Type a quick, messy prompt, click **✨ Prompt Master** above the prompt box, and the draft is replaced with a rewritten version: same intent and scope, but with a clear goal, the context you gave, constraints, and what "done" looks like. It fixes spelling and grammar and never invents requirements. Nothing is sent automatically — review it, tweak it, then press Enter.
 
+<p align="center">
+  <img src=".github/mockup.png" alt="Illustration: a rough prompt in the prompt box, then the Prompt Master button replacing it with a clearer version" width="900">
+  <br><sub>Illustration, not a real screenshot. The real button row looks slightly different in each Claude app.</sub>
+</p>
+
 ## Features
 
 - **Prompt Master** button above the prompt box, with the mod's icon beside it in the desktop app, VS Code and mobile (✨ in the terminal); hotkey `p` when the band has focus
